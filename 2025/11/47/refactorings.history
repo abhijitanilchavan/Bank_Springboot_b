@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;Spring_boot_bank/src/main/webapp/with-draw.jsp&apos; to &apos;with-drawLogin.jsp&apos;" description="Rename resource &apos;with-draw.jsp&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/webapp/with-draw.jsp" name="with-drawLogin.jsp" stamp="1763268560483" updateReferences="true"/>
+</session>
